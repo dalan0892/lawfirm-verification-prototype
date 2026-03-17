@@ -1,0 +1,29 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven
+target/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# OS / temp files
+*.tmp
+*.swp
+*.swo
+
+# Java
+*.class
+
+# Optional: packaged artifacts
+*.jar
+*.war
+*.ear
+
+# Optional: crash/error dumps
+hs_err_pid*
+replay_pid*
